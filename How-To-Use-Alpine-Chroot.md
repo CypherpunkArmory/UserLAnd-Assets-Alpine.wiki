@@ -1,9 +1,8 @@
-How To Use Alpine-Chroot
 alpine-chroot is like the buildArch script. but for any pc.
 
-sudo sh /UserLAnd-Assets-Alpine/Alpine-Chroot.sh
+`sudo sh /UserLAnd-Assets-Alpine/Alpine-Chroot.sh`
 
-How to use alpine
+### How to use alpine
 here are some simple commands:
 
 add	Add new packages to the running system
